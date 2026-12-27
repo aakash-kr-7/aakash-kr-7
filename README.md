@@ -1,292 +1,83 @@
-<div align="center">
+<!--
+  You opened the raw file. Good, me too.
+  Every picture is plain SVG with CSS in it, drawn by the Python in tools/. No libraries.
+  The marks in the first one are counted: 312 pins, 823 squares. Go on, check.
+-->
 
-### `Backend Engineer · Full Scale systems Architect · Distributed Architecture`
+<a href="https://www.aakashkr7.dev">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="assets/stack-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img src="assets/stack-light.svg" width="100%" alt="Aakash Kumar. I built Asweare, a new way to do social media, from scratch. Full-stack engineer, open to tech jobs. Asweare comes apart into five floors: V, the AI planner. About 40 screens. 312 endpoints. 823 access rules. About $40 a month, and it was $158. One request goes down through all of them and comes back with 200 OK.">
+  </picture>
+</a>
 
-*I like coding lol*
+<p align="center">
+  <a href="https://linkedin.com/in/aakash-kumar-978671274"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/key-linkedin-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/key-linkedin-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/key-linkedin-dark.svg"><img src="assets/key-linkedin-light.svg" alt="LinkedIn, say hi"></picture></a>
+  <a href="mailto:aakashkumar94303@gmail.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/key-gmail-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/key-gmail-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/key-gmail-dark.svg"><img src="assets/key-gmail-light.svg" alt="Gmail, write to me"></picture></a>
+  <a href="https://www.aakashkr7.dev"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/key-portfolio-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/key-portfolio-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/key-portfolio-dark.svg"><img src="assets/key-portfolio-light.svg" alt="Portfolio, walk around"></picture></a>
+</p>
 
-<br/>
+## How each floor works
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aakash-kumar-978671274)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f0f0f?style=for-the-badge&logo=github&logoColor=white)](https://aakash-kr-7.github.io)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aakashkumar94303@gmail.com)
+| Floor | The story |
+| :--- | :--- |
+| V | [How I got an AI to run a planner](https://www.aakashkr7.dev/read/v-tools) |
+| Screens | [How I keep 40 of them from turning into a mess](https://www.aakashkr7.dev/read/screens) |
+| API | [What happens to one message](https://www.aakashkr7.dev/read/one-message) |
+| Database | [How it decides who sees what](https://www.aakashkr7.dev/read/database) |
+| AWS | [How I cut the bill](https://www.aakashkr7.dev/read/aws-bill) |
+| Security | [I'm a Certified Ethical Hacker, so I attacked it](https://www.aakashkr7.dev/read/security) |
 
-![Profile Views](https://komarev.com/ghpvc/?username=aakash-kr-7&label=Profile%20Views&color=6366f1&style=for-the-badge)
+## How I got here
 
-</div>
+<p>
+<a href="https://github.com/aakash-kr-7/Aether"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/road-aether-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/road-aether-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/road-aether-dark.svg"><img src="assets/road-aether-light.svg" width="100%" alt="Aether, Mar 2025. A wellness app two of us made in second year. It's where I learned the basics of Flutter and Firebase."></picture></a>
+<a href="https://github.com/aakash-kr-7/sol"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/road-sol-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/road-sol-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/road-sol-dark.svg"><img src="assets/road-sol-light.svg" width="100%" alt="Sol, May 2026. AI companions that remember you. I tried to simulate real human behavior, and it was fun. It taught me SQLite, agent memory and memory management."></picture></a>
+<a href="https://github.com/aakash-kr-7/meno"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/road-meno-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/road-meno-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/road-meno-dark.svg"><img src="assets/road-meno-light.svg" width="100%" alt="MENO, Jun 2026. Memory for coding agents. I started it to play around with MCP and memory graphs, and then I actually needed it. It checks every note against the code before an agent trusts it."></picture></a>
+<a href="https://tryshouldbuild.netlify.app"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/road-shouldbuild-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/road-shouldbuild-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/road-shouldbuild-dark.svg"><img src="assets/road-shouldbuild-light.svg" width="100%" alt="ShouldBuild, Jul 2026. Tells you if your startup idea is worth building. It taught me PostgreSQL, AI pipelines and endpoints. The AI does the research, and my code does the scoring."></picture></a>
+<a href="https://www.asweare.app"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/road-asweare-dark-phone.svg"><source media="(max-width: 600px)" srcset="assets/road-asweare-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/road-asweare-dark.svg"><img src="assets/road-asweare-light.svg" width="100%" alt="Asweare, Oct 2026. A new way to do social media, and everything went into it: Flutter from Aether, PostgreSQL from ShouldBuild, and MENO so my agents remember what we decided. It's live, and people use it every day."></picture></a>
+</p>
 
----
+<a href="v.stl">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="assets/v-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v-dark.svg">
+    <img src="assets/v-light.svg" width="100%" alt="V, the little planner from my app, gets picked up and thrown around. Click it, and you can spin the 3D one yourself.">
+  </picture>
+</a>
 
-<div align="center">
+## Find my bug
 
-## ⚡ What I Actually Do
+A test like this passed, and so did 3,000 others. On the live server, the account was still there.
 
-</div>
-
-```python
-class AakashKumar:
-
-    focus      = ["Memory Architecture", "Async Concurrency", "Vector Retrieval", "Behavioral Simulation"]
-    currently  = "Building SOL — a distributed AI relationship platform with persistent memory"
-    learning   = ["Advanced System Design", "Vector DB Internals", "LLM Engineering", "Distributed Architectures"]
-    open_to    = "Backend infra, data pipelines, or anything that needs a real architecture layer"
-    fun_fact   = "Deployed a full multi-user AI backend with 12 autonomous personas for literally $0"
-
-    def builds(self):
-        return "Systems where the hard problems live in the backend — not the UI"
+```ts
+test("deleting an account clears it", async () => {
+  await markForDeletion(account);
+  await runPurgeJob();
+  expect(await find(account)).toBeNull();
+});
 ```
 
----
-
-<div align="center">
-
-## 🏗️ Projects
-
-</div>
-
-### 🔵 SOL — Distributed AI Relationship Platform
-
-> `FastAPI` &nbsp;·&nbsp; `Flutter` &nbsp;·&nbsp; `ChromaDB` &nbsp;·&nbsp; `SQLite` &nbsp;·&nbsp; `Firebase` &nbsp;·&nbsp; `FCM` &nbsp;·&nbsp; `Railway`
-
-**The most technically demanding thing I've built.** SOL is a persistent-memory AI platform with **12 autonomous personas**, each capable of evolving relationships, recalling emotional context, and initiating conversations — across thousands of concurrent users, at $0 operational cost.
-
 <details>
-<summary><b>🧠 Memory Architecture — Click to expand</b></summary>
+<summary>What did I miss?</summary>
+<br>
 
-<br/>
-
-- **Pair-scoped ChromaDB namespaces** — every user-companion relationship gets its own isolated retrieval namespace. Zero cross-persona memory leakage at the storage layer.
-- **Fully inspectable memory system** — users can view, edit, pin, delete, and override AI memories in real time, directly altering downstream retrieval, contextual recall, relationship state, and response generation.
-- **30+ structured memory signal types** extracted per conversation — episodic memories, emotional events, behavioral tendencies, unresolved topics, entities, relational links.
+The test starts the job itself. On the server, nothing did. [Here's the whole story](https://www.aakashkr7.dev/read/missed).
 
 </details>
 
-<details>
-<summary><b>⚙️ Retrieval Engine — Click to expand</b></summary>
+## My year
 
-<br/>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/year-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/year-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" width="100%" alt="A field of blocks, one for each day, taller when I did more, with my contributions in the last year and my longest streak in orange.">
+</picture>
 
-A **deterministic 5-factor ranking engine** built to solve long-horizon conversational drift:
+Final year of computer science at Bennett University, CGPA 9.16. Looking for tech jobs in Delhi NCR, and [here's my resume](https://www.aakashkr7.dev/the_Aakash_Kumar_Resume.pdf).
 
-```
-Score = f(
-  vector_similarity,       # semantic closeness
-  emotional_salience,      # how emotionally significant the memory is
-  memory_strength,         # reinforcement from repeated recalls
-  recency_decay,           # time-weighted relevance
-  unresolved_context_boost # unsettled threads get priority
-)
-```
-
-</details>
-
-<details>
-<summary><b>🎭 Personality Simulation — Click to expand</b></summary>
-
-<br/>
-
-**132 runtime personality coefficients** per persona. Controls:
-
-| Parameter | What it governs |
-|-----------|----------------|
-| `impulsiveness` | How quickly a persona responds without prompting |
-| `attachment_speed` | Rate of emotional closeness formation |
-| `emotional_volatility` | Swing range of mood-based response shifts |
-| `texting_cadence` | Message pacing, length, and timing patterns |
-| `loneliness_tolerance` | Threshold before proactive outreach triggers |
-| `vulnerability_pacing` | How gradually deep topics are introduced |
-
-</details>
-
-<details>
-<summary><b>🔄 Concurrency & Relationship Simulation — Click to expand</b></summary>
-
-<br/>
-
-- **Async lifecycle infrastructure** — semaphore-controlled worker pools, pair-level async locks, timeout-aware scheduling, executor-offloaded blocking I/O.
-- **Relationship model** — 6 continuously updated behavioral metrics × 5 adaptive relationship stages. Trust, rhythm, openness, comfort, familiarity — all affecting live response generation.
-- **Proactive messaging engine** — contextual callbacks, emotional check-ins, inactivity outreach, shared-world interactions — all under runtime-enforced cooldown, maturity, and quiet-hour constraints.
-
-</details>
-
-<details>
-<summary><b>🗄️ Persistence & Infrastructure — Click to expand</b></summary>
-
-<br/>
-
-```
-Storage Layer  →  19 relational tables, 28 indexed query paths
-               →  High-frequency emotional telemetry separated from
-                  long-term narrative retrieval and behavioral analytics
-Infra          →  FastAPI backend + ChromaDB + async workers + SQLite + FCM
-               →  Entire stack on free-tier services
-Cost           →  $0.00 — fully live, multi-user, production system
-```
-
-</details>
-
----
-
-### 🟣 AURORA — Speech Emotion Recognition System
-
-> `Python` &nbsp;·&nbsp; `CNN` &nbsp;·&nbsp; `BiLSTM` &nbsp;·&nbsp; `MFCC Feature Engineering` &nbsp;·&nbsp; `TensorFlow`
-
-End-to-end SER pipeline trained on **10,000+ audio samples** across RAVDESS, CREMA-D, and TESS. Unified training pipeline with feature extraction, normalization, augmentation, and dataset harmonization.
-
-| Architecture | Accuracy | Notes |
-|---|---|---|
-| SVM | 73% | Baseline |
-| BiLSTM | 82% | Sequential context |
-| **CNN** | **95% ✓** | **Optimal — best at 2D spectrogram pattern extraction** |
-
----
-
-### 🟢 AETHER — Full-Stack Wellness App
-
-> `Flutter` &nbsp;·&nbsp; `Firebase` &nbsp;·&nbsp; `Firestore` &nbsp;·&nbsp; `System Design`
-
-Firestore backend with **8+ user-scoped collections** under a strict single-owner data model. Custom Firebase security rules enforcing per-user data isolation. Time-series journal schemas architected for future analytics pipelines.
-
-**20+ async UI states** managed across 10+ network-bound screens — explicit error/loading/partial-render handling on every screen. No optimistic fallbacks. No shortcuts.
-
-> 🏆 **Top 100 University Projects — Bennett University, 2025**
-
----
-
-<div align="center">
-
-## 🔬 Research
-
-</div>
-
-### Paraphrase-Robust Fake News Detection Using DL and Hybrid AI Models
-
-> `NLP` &nbsp;·&nbsp; `ML` &nbsp;·&nbsp; `Deep Learning` &nbsp;·&nbsp; `Sentence Embeddings` &nbsp;·&nbsp; `Ensemble Models`
-
-Built a paraphrase-aware detection pipeline across **190,000+ claims** and **33,294 unique paraphrase sets** — specifically designed to expose robustness failures in misinformation models under LLM-style paraphrased inputs.
-
-```
-Best Config: V5 — Weighted Lexical-Semantic Ensemble
-
-  Accuracy              →  0.7648
-  Precision             →  0.8219
-  Recall                →  0.7709
-  F1 Score              →  0.7956
-  Prediction Consistency→  0.9328   ← stable across original & paraphrase
-  Original-Para Agree   →  0.9375
-```
-
-Benchmarked: TF-IDF · MiniLM · MPNet · Logistic Regression · 5 model configurations
-
----
-
-<div align="center">
-
-## 🛠️ Tech Stack
-
-</div>
-
-<div align="center">
-
-### Languages
-<p>
-<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://dart.dev" target="_blank"><img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42"/></a>
-</p>
-
-### Mobile & Frontend
-<p>
-<a href="https://flutter.dev" target="_blank"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://developer.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="42" height="42"/></a>
-</p>
-
-### Backend & Databases
-<p>
-<a href="https://firebase.google.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://www.sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://mariadb.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="42" height="42"/></a>
-</p>
-
-### ML & AI
-<p>
-<a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="42" height="42"/></a>
-</p>
-
-### Tools & Environment
-<p>
-<a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42"/></a>&nbsp;&nbsp;
-<a href="https://kotlinlang.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="42" height="42"/></a>
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-## 📊 GitHub Stats
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=aakash-kr-7&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=c9d1d9" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aakash-kr-7&theme=tokyonight&hide_border=true&background=0d1117&ring=6366f1&fire=6366f1&currStreakLabel=6366f1" alt="GitHub Streak" />
-
-</div>
-
----
-
-<div align="center">
-
-## 🏅 Achievements
-
-</div>
-
-```
-🎓  B.Tech CSE — Bennett University         CGPA: 9.19 / 10   SAT: 1530 / 1600
-🔐  Certified Ethical Hacker (CEH)          EC-Council · Feb 2026 – Mar 2027
-💻  CodeChef                                3★ Division 3 - Best contest rank - 55
-🏆  Top 100 University Projects             Bennett University — Aether, 2025
-```
-
----
-
-<div align="center">
-
-## 📡 Currently Exploring
-
-</div>
-
-```
-▸  Scaling vector retrieval pipelines for long-horizon conversational memory
-▸  Optimizing async concurrency patterns in high-throughput Python systems
-▸  LLM engineering — prompt architecture, evaluation, and robustness testing
-▸  Distributed system design for stateful AI applications
-```
-
----
-
-<div align="center">
-
-## 🤝 Connect
-
-**Open to collaborating on backend systems, data pipelines, or full scale projects.**
-
-[![LinkedIn](https://img.shields.io/badge/Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aakash-kumar-978671274)
-[![Email](https://img.shields.io/badge/Drop_a_mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aakashkumar94303@gmail.com)
-[![Portfolio](https://img.shields.io/badge/See_my_work-0f0f0f?style=for-the-badge&logo=github&logoColor=white)](https://aakash-kr-7.github.io)
-
-
-<br/>
-
----
-
-<sub>Built with love · Try to have fun while i am at it · $0 operational cost babyyyy</sub>
-
-</div>
+<img src="https://komarev.com/ghpvc/?username=aakash-kr-7&style=flat-square&color=555555&label=visits" alt="">
