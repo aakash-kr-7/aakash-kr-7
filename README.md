@@ -78,6 +78,6 @@ The test starts the job itself. On the server, nothing did. [Here's the whole st
   <img src="assets/year-light.svg" width="100%" alt="A field of blocks, one for each day, taller when I did more, with my contributions in the last year and my longest streak in orange.">
 </picture>
 
-Final year of computer science at Bennett University, CGPA 9.16. Looking for tech jobs in Delhi NCR, and [here's my resume](https://www.aakashkr7.dev/the_Aakash_Kumar_Resume.pdf).
+Final year of computer science at Bennett University, CGPA 9.16. Looking for tech jobs, and [here's my resume](https://www.aakashkr7.dev/the_Aakash_Kumar_Resume.pdf).
 
 <img src="https://komarev.com/ghpvc/?username=aakash-kr-7&style=flat-square&color=555555&label=visits" alt="">
